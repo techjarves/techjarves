@@ -63,6 +63,14 @@ I develop open-source developer tools, custom Android ROM environments, and high
 
 ---
 
+### 📊 GitHub Statistics
+
+<p align="center">
+  <!-- GitHub Overall Stats (Total Stars, Commits, PRs, Rank) -->
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=techjarves&show_icons=true&theme=tokyonight" alt="Tech Jarves GitHub Stats" />
+  <br/><br/>
+
+</p>
 
 
 ### Connect
